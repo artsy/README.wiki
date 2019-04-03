@@ -1,0 +1,1 @@
+Practices are how we handle cross-cutting concerns across product teams, they are light-weight team structures which come together regularly to discuss.
